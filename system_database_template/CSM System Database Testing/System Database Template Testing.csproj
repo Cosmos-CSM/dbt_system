@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+	<PackageId>System.Database.Template.Testing</PackageId>
+	<RootNamespace>System_Database_Template_Testing</RootNamespace>
+	  
+	  
+	<Authors>Erick Ponciano</Authors>
+	<Company>Cosmos (CSM)</Company>
+	<RepositoryUrl>https://github.com/Cosmos-CSM/csm_system_database</RepositoryUrl>
+	
+	<Nullable>enable</Nullable>
+	<OutputType>Exe</OutputType>
+	<IsPackable>true</IsPackable>
+	<IsTestProject>false</IsTestProject>
+	<ImplicitUsings>enable</ImplicitUsings>
+	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CSM.Database.Testing" Version="8.0.0" />
+	<PackageReference Include="xunit.v3" Version="3.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CSM System Database Core\System Database Template.csproj" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>
